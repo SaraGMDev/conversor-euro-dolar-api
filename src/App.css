@@ -1,0 +1,21 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.formulario{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+label{
+  display:none;
+}
+
+input{
+  padding: 10px;
+}
